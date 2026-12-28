@@ -7,6 +7,8 @@
 \usepackage{tabularx}
 \usepackage[table]{xcolor}
 \usepackage{graphicx}
+\setlength{\parskip}{0.05cm}
+\setlength{\parindent}{0pt}
 \titleformat{\chapter}[hang]{\normalfont\huge\bfseries}{\thechapter.}{1em}{}
 
 
@@ -111,7 +113,55 @@ Excel organizes data in cells arranged by rows and columns. A formula begins wit
 \large{\textbf {Microsoft PowerPoint}}\\
 PowerPoint presents information as slides. A useful slide has a clear title and a small amount of readable text. A diagram or chart can explain a relationship that would take several sentences to describe. Speakers can add details while presenting.\\
 \chapter{Excel and PowerPoint in Practice}
+A spreadsheet can turn a list of measurements into a useful summary. Consider a simple table containing time and distance. If distance is in metres and time is in seconds, dividing distance by time gives the average speed in metres per second over that interval from the start.\\
+\begin{table}[!h]
+    \centering
+     \renewcommand{\arraystretch}{1.5}
+    \begin{tabularx}{\textwidth}{|X|X|X|}\hline
+    \rowcolor{blue!20}
+       Time(s)  & Distance (m) & Speed \\ \hline
+       1 & 5 & 5 \\ \hline
+       2 & 10 & 5 \\ \hline
+       3 & 17 & 5.67 \\ \hline
+       4 & 27 & 6.75 \\ \hline
+    \end{tabularx}
+      \caption{Illustrative measurements. Speed values are rounded for display}
+    \label{tab:placeholder}
+\end{table}
+If time is in column A and distance is in column B, the formula in C2 can be =B2/A2. The formula can then be copied down. A time of zero must be handled before dividing. A chart can display speed against time. A second chart can use distance as the horizontal axis.\\
+
+\large{\textbf {Summarizing and presenting data}}\\
+A PivotTable summarizes records by categories. For example, a table containing a faculty, a university and a student count can be summarized by faculty or by university. A cross-tabulation can place universities in rows and faculties in columns. The values can show sums of student counts.\\
+
+For a presentation, the group can place one chart on a slide and explain its axes. The slide title should identify what is being measured. Checking labels and units helps the audience interpret the graph correctly.\\
 \chapter{Git and Version Control}
+Git is a distributed version control system. It records snapshots of a project over time. A repository contains project files and their recorded history. Version control can help a team review changes and recover an earlier version of a tracked file. [4]\\
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=1\linewidth]{figure 4.png}
+    \caption{A common Git workflow. Source: original diagram.}
+    \label{fig:placeholder}
+\end{figure}
+
+\large{\textbf {Basic commands}}\\
+
+\begin{table}[!h]
+    \centering
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabularx}{\textwidth}{|X|X|}\hline
+    \rowcolor{blue!20}
+       Command  & Purpose  \\ \hline
+       git staus & Show the state of the working directory \\ \hline
+       git add & Stage selected changes \\ \hline
+       git commit & Record staged changes in the local history \\ \hline
+       git puch & Send local commits to a remote repository \\ \hline
+       git pull & Fetch and integrate remote changes \\ \hline
+    \end{tabularx}
+    \label{tab:placeholder}
+\end{table}
+A commit should have a short message describing the change. For example, “Add introduction to TIC report” tells teammates what was recorded. Before committing, a student can check the staged files to avoid including temporary files or private information.\\
+
+Git can also use branches to work on changes separately. When changes affect the same part of a file, a merge may require someone to resolve a conflict. Text files are generally easier to compare line by line than binary files such as Word documents.
 \chapter{GitHub and Teamwork}
 \chapter{A Practical Project Workflow}
 \chapter*{Conclution}
