@@ -7,6 +7,7 @@
 \usepackage{tabularx}
 \usepackage[table]{xcolor}
 \usepackage{graphicx}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}
 \setlength{\parskip}{0.05cm}
 \setlength{\parindent}{0pt}
 \titleformat{\chapter}[hang]{\normalfont\huge\bfseries}{\thechapter.}{1em}{}
@@ -163,11 +164,52 @@ A commit should have a short message describing the change. For example, “Add 
 
 Git can also use branches to work on changes separately. When changes affect the same part of a file, a merge may require someone to resolve a conflict. Text files are generally easier to compare line by line than binary files such as Word documents.
 \chapter{GitHub and Teamwork}
+GitHub hosts Git repositories online and provides tools for collaboration. A repository can contain source files, documents and a README that explains the project. Repositories may be public or private. A public repository can be viewed by others, so the team should review its contents before publishing. [5]\\
+
+\large{\textbf {Organizing a shared repository}}\\
+For this project, the group can create folders for Word, LaTeX, HTML, Excel and PowerPoint files. A README at the root can list the group members and explain the purpose of each folder. The LaTeX folder can include the source file and a text file containing the Overleaf project link.\\
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=1\linewidth]{figure 5.png}
+    \caption{Example folder structure for a shared repository. Source: original illustration.}
+    \label{fig:placeholder}
+\end{figure}
+Each student should contribute their own files using their own Git account and the access granted by the repository owner. A short commit message makes the contribution easier to identify. The group can review the repository page to check that every required file is present.\\
+
+\large{\textbf {Reviewing changes}}\\
+A pull request is a way to propose changes from one branch to another. Teammates can review the changes and discuss them before merging. For a small project, the group can agree on a simple process for updating files and avoid editing the same document at the same time.\\
+
+Passwords, access tokens and private information should never be uploaded. If the repository is public, include only the information needed for the assignment. Check links and file names from the repository page before submitting its address. \\
 \chapter{A Practical Project Workflow}
-\chapter*{Conclution}
-\addcontentsline{toc}{chapter}{conclution}
+The team can start by agreeing on an outline for the TIC report. One student drafts the Word version. Another prepares the LaTeX version using the same sections. A third builds a simple HTML and CSS page from the main ideas. The three students can divide the Excel exercises and share responsibility for the repository.\\
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=1\linewidth]{figure 6.png}
+    \caption{ Suggested team workflow. Source: original diagram.}
+    \label{fig:placeholder}
+\end{figure}
+
+\large{\textbf {Final review}}\\
+The group should compare the Word and LaTeX sections, open the website in a browser and check the Excel formulas. The team should confirm that the PivotTables and charts match the exercise data. A short presentation can summarize the main findings and demonstrate the files.\\
+
+\large{\textbf {Conclusion}}\\
+TIC tools support different stages of a project. Word and LaTeX help prepare reports, web technologies present information online, and Excel supports calculations and summaries. Git records changes while GitHub provides a shared place to organize the project. Clear responsibilities and a final review help the team submit a consistent set of files.\\
 \chapter*{References}
 \addcontentsline{toc}{chapter}{References}
+
+[1] Google Workspace. Products and features.\\\href{ https://workspace.google.com/features/}{ https://workspace.google.com/features/}\par[2] Google Workspace Learning Center.Google Docs training and help.  \par
+\href{https://support.google.com/a/users/answer/9282664?hl=en}{https://support.google.com/a/users/answer/9282664?hl=en}\par
+[3] Microsoft. Microsoft 365.\\
+\href{https://www.microsoft.com/en-us/microsoft-365 }{https://www.microsoft.com/en-us/microsoft-365 }\par
+[4] Scott Chacon and Ben Straub. Pro Git, “About Version Control.” \\
+\href{https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control}{https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control}\par
+[5] GitHub Docs. About repositories.\\
+\href{https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories}{https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories}\par
+\vfill
+\begin{flushright}
+    {\LARGE\textit{THANK YOU,SIR.}}
+\end{flushright}
+
 
 \clearpage
 
